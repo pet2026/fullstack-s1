@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>טבלת CSS ויזואלית</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    padding: 20px;
+    background-color: #f9f9f9;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+
+  th {
+    background-color: #007ACC;
+    color: white;
+  }
+
+  td.example {
+    font-weight: bold;
+  }
+
+  .color-example {
+    color: red;
+  }
+
+  .bg-example {
+    background-color: lightblue;
+  }
+
+  .border-example {
+    border: 2px dashed green;
+    padding: 5px;
+  }
+
+  .font-example {
+    font-family: 'Courier New', monospace;
+    font-size: 18px;
+    font-style: italic;
+  }
+
+  .opacity-example {
+    background-color: orange;
+    opacity: 0.5;
+  }
+
+  .shadow-example {
+    box-shadow: 2px 2px 5px gray;
+    padding: 10px;
+  }
+
+  .transform-example {
+    display: inline-block;
+    transform: rotate(15deg);
+    padding: 5px;
+    background-color: #eee;
+  }
+
+  .flex-example {
+    display: flex;
+    justify-content: space-between;
+    background-color: #d0f0d0;
+    padding: 10px;
+  }
+
+  .grid-example {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 5px;
+    background-color: #f0d0d0;
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h1>טבלת CSS - דוגמאות ויזואליות</h1>
+
+<table>
+  <tr>
+    <th>שם הגדרה</th>
+    <th>תפקיד</th>
+    <th>דוגמה</th>
+  </tr>
+  <tr>
+    <td>color</td>
+    <td>צבע הטקסט</td>
+    <td class="example color-example">טקסט אדום</td>
+  </tr>
+  <tr>
+    <td>background-color</td>
+    <td>צבע רקע</td>
+    <td class="example bg-example">רקע תכלת</td>
+  </tr>
+  <tr>
+    <td>border</td>
+    <td>גבול האלמנט</td>
+    <td class="example border-example">גבול ירוק מקווקו</td>
+  </tr>
+  <tr>
+    <td>font-family / font-size / font-style</td>
+    <td>גופן, גודל וסגנון</td>
+    <td class="example font-example">טקסט מעוצב</td>
+  </tr>
+  <tr>
+    <td>opacity</td>
+    <td>שקיפות</td>
+    <td class="example opacity-example">50% שקיפות</td>
+  </tr>
+  <tr>
+    <td>box-shadow</td>
+    <td>צל סביב האלמנט</td>
+    <td class="example shadow-example">צל אפור</td>
+  </tr>
+  <tr>
+    <td>transform</td>
+    <td>סיבוב / קנה מידה</td>
+    <td class="example transform-example">סיבוב 15°</td>
+  </tr>
+  <tr>
+    <td>display: flex</td>
+    <td>יישור אלמנטים ב-Flexbox</td>
+    <td class="example flex-example">
+      <span>פריט 1</span>
+      <span>פריט 2</span>
+      <span>פריט 3</span>
+    </td>
+  </tr>
+  <tr>
+    <td>display: grid</td>
+    <td>רשת Grid</td>
+    <td class="example grid-example">
+      <div>1</div>
+      <div>2 (רחב יותר)</div>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

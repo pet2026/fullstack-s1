@@ -1,0 +1,163 @@
+h1 {
+  text-shadow: 2px 2px red;
+  color: green;
+  text-align: center;
+  font-style: italic;
+  text-decoration: underline;
+  font-weight: bold;
+  font-family: 'Guttman Rashi', Courier, monospace;
+}
+
+h1:hover {
+  background-image: linear-gradient(to right, red, yellow, pink);
+}
+img {
+  width: 20%;
+}
+img.p2 {
+  width: 200px;
+  height: 200px;
+  transform: rotate(7deg);
+  position: relative;
+  animation-name: moveIt;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes moveIt {
+  0% {
+    left: 0px;
+    top: 0px;
+    transform: rotate(180deg);
+  }
+  100% {
+    left: 100px;
+    top: 0px;
+    transform: rotate(120deg);
+  }
+}
+/*---------------------- Q16-------------------- */
+@keyframes rectangle {
+  0% {
+    left: 0px;
+    top: 0px;
+    transform: rotate(360deg);
+  }
+  25% {
+    left: 150px;
+    top: 0px;
+  }
+  50% {
+    left: 150px;
+    top: 150px;
+    transform: rotate(180deg);
+  }
+  75% {
+    left: 0px;
+    top: 150px;
+  }
+  100% {
+    left: 0px;
+    top: 0px;
+  }
+}
+/*---------------------- Q19-------------------- */
+
+@keyframes star {
+  0% {
+    left: 180px;
+    top: 0px;
+  }
+  10% {
+    left: 210px;
+    top: 200px;
+  }
+  20% {
+    left: 360px;
+    top: 200px;
+    transform: rotate(360deg);
+  }
+  30% {
+    left: 260px;
+    top: 300px;
+  }
+  40% {
+    left: 300px;
+    top: 400px;
+  }
+  50% {
+    left: 180px;
+    top: 330px;
+  }
+  60% {
+    left: 100px;
+    top: 400px;
+    transform: rotate(360deg);
+  }
+  70% {
+    left: 120px;
+    top: 300px;
+  }
+  80% {
+    left: 0px;
+    top: 200px;
+  }
+  90% {
+    left: 150px;
+    top: 200px;
+  }
+  100% {
+    left: 180px;
+    top: 0px;
+  }
+}
+div.d3 {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  position: relative;
+  transition: 4s;
+
+  animation-name: star;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+div {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  position: relative;
+  transition: 4s;
+
+  animation-name: rectangle;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+  animation-direction: alternate;
+}
+
+div:hover {
+  transform: translateX(100px);
+  background-color: bisque;
+}
+
+div {
+   width: 100px;
+  height: 50px;
+  background-color: red;
+  font-weight: bold;
+  position: relative;
+  animation-name: move_div;
+  animation-duration: 5s;
+  animation-fill-mode: forwards;    
+}
+
+#div1 {animation-timing-function: linear;}
+#div2 {animation-timing-function: ease;}
+#div3 {animation-timing-function: ease-in;}
+#div4 {animation-timing-function: ease-out;}
+#div5 {animation-timing-function: ease-in-out;}
+
+@keyframes move_div  {
+  from {left: 0px;}
+  to {left: 300px;}
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+div {
+    width: 100px;
+    height: 100px;
+    left:0px;
+    top:100px;
+    background-color: red;
+    position: relative;
+    -webkit-animation-name: example; /* Safari 4.0 - 8.0 */
+    -webkit-animation-duration: 20s; /* Safari 4.0 - 8.0 */
+    animation-name: example;
+    animation-duration: 20s;
+}
+
+
+
+
+@keyframes example {
+    0%   {background-color:red;   left:0px; top:0px;    }
+    7%  {background-color:yellow; left:100px; top:200px;}
+    14%  {background-color:blue;  left:200px; top:200px;}
+    21%  {background-color:green; left:300px; top:0px;  }
+    28% {background-color:red;    left:400px; top:200px;}
+    38%   {background-color:red;  left:500px; top:100px;}
+    42%  {background-color:yellow;left:400px; top:300px;}
+    49%  {background-color:blue;  left:400px; top:500px;}
+    63%  {background-color:green; left:300px; top:400px;}
+    70% {background-color:red;    left:200px; top:500px;}
+    77%   {background-color:red;  left:200px; top:250px;}
+    84%  {background-color:yellow;left:100px; top:420px;}
+    91%  {background-color:blue;  left:100px; top:300px;}
+  
+    100% {background-color:red; left:0px; top:0px;}
+}
+</style>
+</head>
+<body>
+
+<p><b>Note:</b> This example does not work in Internet Explorer 9 and earlier versions.</p>
+
+<div></div>
+
+</body>
+</html>

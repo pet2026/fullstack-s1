@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>מדריך CSS ויזואלי</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f9f9f9;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    color: #007ACC;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+  }
+  th {
+    background-color: #007ACC;
+    color: white;
+  }
+  td.example {
+    font-weight: bold;
+  }
+
+  /* צבע טקסט ורקע */
+  .color { color: red; }
+  .bg { background-color: lightblue; }
+  .bg-image { background-image: url('https://via.placeholder.com/100'); background-size: cover; height: 50px; }
+
+  /* גבול */
+  .border { border: 2px dashed green; padding: 5px; }
+  .border-radius { border: 2px solid #000; border-radius: 10px; padding: 5px; }
+
+  /* פונטים */
+  .font { font-family: 'Courier New', monospace; font-size: 18px; font-style: italic; }
+  .font-weight { font-weight: bold; }
+  .text-align { text-align: right; }
+  .text-decoration { text-decoration: underline; }
+  .text-transform { text-transform: uppercase; }
+  .line-height { line-height: 2; }
+  .letter-spacing { letter-spacing: 3px; }
+  .word-spacing { word-spacing: 10px; }
+
+  /* מרווחים */
+  .margin { margin: 10px; background-color: #e0f7fa; }
+  .padding { padding: 15px; background-color: #fff3e0; }
+
+  /* מימדים */
+  .width { width: 200px; background-color: #f0f0f0; margin: auto; }
+  .height { height: 50px; background-color: #f0f0f0; }
+  .max-width { max-width: 150px; background-color: #d0f0d0; }
+  .min-width { min-width: 150px; background-color: #d0f0d0; }
+  .max-height { max-height: 50px; background-color: #f0d0d0; }
+  .min-height { min-height: 50px; background-color: #f0d0d0; }
+
+  /* מיקום */
+  .position { position: relative; top: 10px; left: 10px; background-color: #ffe0e0; padding: 5px; }
+  .z-index { position: relative; z-index: 10; background-color: #e0e0ff; padding: 5px; }
+
+  /* Overflow */
+  .overflow { width: 100px; height: 30px; overflow: hidden; background-color: #d0d0d0; }
+  .overflow-x { width: 100px; overflow-x: auto; white-space: nowrap; background-color: #f0e0f0; }
+  .overflow-y { height: 30px; overflow-y: scroll; background-color: #f0f0e0; }
+
+  /* קורסור ושקיפות */
+  .cursor { cursor: pointer; background-color: #e0ffe0; padding: 5px; }
+  .opacity { background-color: orange; opacity: 0.5; }
+
+  /* טרנזישן וצורות */
+  .transition { transition: all 0.5s ease; padding: 5px; background-color: #f0f0f0; }
+  .transform { display: inline-block; transform: rotate(15deg); padding: 5px; background-color: #eee; }
+
+  /* צל */
+  .box-shadow { box-shadow: 2px 2px 5px gray; padding: 10px; }
+  .text-shadow { text-shadow: 1px 1px 2px black; }
+
+  /* Flexbox */
+  .flex { display: flex; justify-content: space-between; background-color: #d0f0d0; padding: 10px; }
+  .align-items { display: flex; align-items: center; height: 50px; background-color: #f0d0f0; }
+  .align-self { display: flex; height: 50px; background-color: #f0e0f0; }
+  .align-self span { align-self: flex-start; background-color: #ccc; padding: 5px; }
+
+  /* Grid */
+  .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 5px; background-color: #f0d0d0; padding: 10px; }
+
+  /* רשימות */
+  .list-style { list-style-type: disc; text-align: left; }
+
+  /* Float / Clear */
+  .float { float: right; width: 100px; background-color: #ffd0d0; }
+  .clear { clear: both; background-color: #d0ffd0; }
+
+</style>
+</head>
+<body>
+
+<h1>מדריך CSS ויזואלי - 50 הגדרות נפוצות</h1>
+
+<table>
+  <tr>
+    <th>שם הגדרה</th>
+    <th>תפקיד</th>
+    <th>דוגמה</th>
+  </tr>
+
+  <!-- צבעים ורקע -->
+  <tr><td>color</td><td>צבע הטקסט</td><td class="example color">טקסט אדום</td></tr>
+  <tr><td>background-color</td><td>צבע רקע</td><td class="example bg">רקע תכלת</td></tr>
+  <tr><td>background-image</td><td>תמונת רקע</td><td class="example bg-image"></td></tr>
+
+  <!-- גבולות -->
+  <tr><td>border</td><td>גבול</td><td class="example border">גבול ירוק מקווקו</td></tr>
+  <tr><td>border-radius</td><td>פינות מעוגלות</td><td class="example border-radius">פינות עגולות</td></tr>
+
+  <!-- פונטים -->
+  <tr><td>font-family / font-size / font-style</td><td>גופן, גודל וסגנון</td><td class="example font">טקסט מעוצב</td></tr>
+  <tr><td>font-weight</td><td>עובי הגופן</td><td class="example font-weight">מודגש</td></tr>
+  <tr><td>text-align</td><td>יישור טקסט</td><td class="example text-align">יישור לימין</td></tr>
+  <tr><td>text-decoration</td><td>קו תחתון / חוצה</td><td class="example text-decoration">קו תחתון</td></tr>
+  <tr><td>text-transform</td><td>המרת אותיות</td><td class="example text-transform">אותיות גדולות</td></tr>
+  <tr><td>line-height</td><td>גובה שורה</td><td class="example line-height">שורה גבוהה</td></tr>
+  <tr><td>letter-spacing</td><td>רווח בין אותיות</td><td class="example letter-spacing">א ל ו פ ת</td></tr>
+  <tr><td>word-spacing</td><td>רווח בין מילים</td><td class="example word-spacing">מילה   נוספת</td></tr>
+
+  <!-- מרווחים -->
+  <tr><td>margin</td><td>מרווח חיצוני</td><td class="example margin">מרווח 10px</td></tr>
+  <tr><td>padding</td><td>מרווח פנימי</td><td class="example padding">פדינג 15px</td></tr>
+
+  <!-- מימדים -->
+  <tr><td>width</td><td>רוחב</td><td class="example width">200px</td></tr>
+  <tr><td>height</td><td>גובה</td><td class="example height">50px</td></tr>
+  <tr><td>max-width</td><td>רוחב מקסימלי</td><td class="example max-width">מקסימום 150px</td></tr>
+  <tr><td>min-width</td><td>רוחב מינימלי</td><td class="example min-width">מינימום 150px</td></tr>
+  <tr><td>max-height</td><td>גובה מקסימלי</td><td class="example max-height">מקסימום 50px</td></tr>
+  <tr><td>min-height</td><td>גובה מינימלי</td><td class="example min-height">מינימום 50px</td></tr>
+
+  <!-- מיקום -->
+  <tr><td>position</td><td>סוג מיקום</td><td class="example position">מיקום יחסית</td></tr>
+  <tr><td>z-index</td><td>סדר שכבות</td><td class="example z-index">z-index 10</td></tr>
+
+  <!-- Overflow -->
+  <tr><td>overflow</td><td>מה קורה כשחריגה</td><td class="example overflow">תוכן גדול</td></tr>
+  <tr><td>overflow-x</td><td>חריגה אופקית</td><td class="example overflow-x">טקסט ארוך גלילה</td></tr>
+  <tr><td>overflow-y</td><td>חריגה אנכית</td><td class="example overflow-y">טקסט ארוך גלילה</td></tr>
+
+  <!-- סמן ושקיפות -->
+  <tr><td>cursor</td><td>סמן העכבר</td><td class="example cursor">סמן Pointer</td></tr>
+  <tr><td>opacity</td><td>שקיפות</td><td class="example opacity">50% שקיפות</td></tr>
+
+  <!-- טרנזישן וצורות -->
+  <tr><td>transition</td><td>אנימציה</td><td class="example transition">transition: 0.5s</td></tr>
+  <tr><td>transform</td><td>סיבוב / קנה מידה</td><td class="example transform">סיבוב 15°</td></tr>
+
+  <!-- צל -->
+  <tr><td>box-shadow</td><td>צל סביב האלמנט</td><td class="example box-shadow">צל אפור</td></tr>
+  <tr><td>text-shadow</td><td>צל לטקסט</td><td class="example text-shadow">טקסט עם צל</td></tr>
+
+  <!-- Flexbox -->
+  <tr><td>display: flex</td><td>יישור Flex</td><td class="example flex"><span>1</span><span>2</span><span>3</span></td></tr>
+  <tr><td>align-items</td><td>יישור ציר משני</td><td class="example align-items"><span>טקסט מרכז</span></td></tr>
+  <tr><td>align-self</td><td>יישור פריט בודד</td><td class="example align-self"><span>פריט עליון</span></td></tr>
+
+  <!-- Grid -->
+  <tr><td>display: grid</td><td>רשת Grid</td><td class="example grid"><div>1</div><div>2 (רחב יותר)</div></td></tr>
+
+  <!-- רשימות -->
+  <tr><td>list-style-type</td><td>סוג סימון רשימה</td><td class="example"><ul class="list-style"><li>פריט 1</li><li>פריט 2</li></ul></td></tr>
+
+  <!-- Float / Clear -->
+  <tr><td>float</td><td>הצפה שמאל/ימין</td><td class="example float">מימין</td></tr>
+  <tr><td>clear</td><td>איפוס הצפה</td><td class="example clear">לא צף</td></tr>
+
+</table>
+
+</body>
+</html>

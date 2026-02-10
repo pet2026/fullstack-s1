@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>טופס</title>
+</head>
+
+<body>
+  <Form Method="Post" Action="aa.asp">
+
+    <label for="Pname">* Personal Name</label>
+    <Input Type="Text" Size="20" Id="Pname" Name="Pname" maxlength="5" placeholder="Enter Personal Name" required
+      autocomplete="off"><br>
+
+    <label for="LName">Last Name</label>
+    <Input Type="Text" Size="30" Id="LName" Name="LName" autocomplete="on"><br>
+
+    <label for="password">Your password</label>
+    <Input Type="password" Size="30" Id="password" Name="password" autofocus><br>
+
+    <label for="number">Your age</label>
+    <Input Type="number" Size="30" Id="number" Name="number" min="1" max="130" value="20"><br>
+
+    <label for="range">your value </label>
+    <Input Type="range" Size="30" Id="range" Name="range" min="1" max="130" value="20"><br>
+
+    <label for="color">choose Color </label>
+    <Input Type="color" Id="color" Name="color"><br>
+
+    <label for="mySite">Enter Your site URL </label>
+    <Input Type="url" Id="mySite" Name="mySite"><br>
+
+    <label for="files">send me your picture </label>
+    <Input Type="file" Id="files" Name="files" multiple><br>
+
+    <label for="mail">Enter your Email</label>
+    <Input Type="email" Id="mail" Name="mail" multiple><br><br>
+
+    <label for="מאכלים">בחר מנה ראשית </label><br>
+
+    <SELECT NAME="מאכלים">
+      <OPTION Value="שניצל" ID="SH">שניצל </OPTION>
+      <OPTION Value="פלאפל" ID="FA">פלאפל </OPTION>
+      <OPTION Value="שווארמה" ID="SHW">שווארמה </OPTION>
+      <OPTION Value="פילה" ID="FE">פילה </OPTION>
+    </SELECT>
+    <br><br><br>
+
+    <label for="gender">Your Gender</label>
+
+    <br> <INPUT TYPE="RADIO" NAME="gender" ID="male" Value="male"> male
+    <br> <INPUT TYPE="RADIO" NAME="gender" ID="Female" Value="Female"> Female
+    <br> <INPUT TYPE="RADIO" NAME="gender" ID="Idont" Value="Idont"> i don't wana tell
+    <br> <INPUT TYPE="RADIO" NAME="gender" ID="both" Value="both"> both
+
+    <br>
+    <br>
+    <label for="gender">do you smoke</label>
+    <br> <INPUT TYPE="RADIO" NAME="Smoke" ID="yes" Value="yes"> yes
+    <br> <INPUT TYPE="RADIO" NAME="Smoke" ID="no" Value="no"> no
+    <br> <INPUT TYPE="RADIO" NAME="Smoke" ID="sometimes" Value="sometimes"> sometimes
+
+    <br><br>
+
+    <label for="food">what food toy wana eat</label>
+    <br> <INPUT TYPE="checkbox" NAME="Smoke" ID="falafel" Value="falafel"> falafel
+    <br> <INPUT TYPE="checkbox" NAME="Smoke" ID="shawarma" Value="shawarma"> shawarma
+    <br> <INPUT TYPE="checkbox" NAME="Smoke" ID="pizza" Value="pizza"> pizza
+
+    <br><br><br>
+
+    <label for="mysite">בחר מנוע חיפוש מועדף</label><br>
+    <SELECT NAME="mysite" multiple size="3">
+      <OPTION Value="google" ID="google">google is search engine! </OPTION>
+      <OPTION Value="Bing" ID="Bing">Bing </OPTION>
+      <OPTION Value="Yahoo" ID="Yahoo">Yahoo </OPTION>
+      <OPTION Value="Baidu" ID="Baidu">Baidu </OPTION>
+      <OPTION Value="Yandex" ID="Yandex">Yandex </OPTION>
+      <OPTION Value="duckduckgo" ID="duckduckgo">duckduckgo </OPTION>
+      <OPTION Value="Ask" ID="Ask">Ask </OPTION>
+      <OPTION Value="Ecosia" ID="Ecosia">Ecosia </OPTION>
+
+    </SELECT>
+    <br><br>
+
+    <label for="data">כמה מילים על עצמי</label><br>
+    <Textarea name="data" rows="4" cols="60">  </textarea>
+
+
+    <br><label for="date">בחר תאריך</label>
+    <br><input type="Date" name="date"><br>
+
+    <br><label for="time">בחר שעה</label>
+    <br><input type="time" name="time"><br>
+
+    <br><label for="Month">בחר חודש</label>
+    <br><input type="Month" name="month"><br>
+
+    <br><br>
+    <Input Type="Reset" Value="Clear"><br>
+    <Input Type="Submit" Value="Send Data"><br>
+    <input type="image" src="send.gif" alt="Submit" width="48" height="48"><br>
+
+  </Form>
+
+
+</body>
+
+</html>
